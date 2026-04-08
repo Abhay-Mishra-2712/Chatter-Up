@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <title>ChatterUp 💬</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="./style.css" />
+
+    <!-- Socket.io client -->
+    <script src="/socket.io/socket.io.js"></script>
+</head>
+
+<body>
+
+    <!-- Onboarding Modal -->
+    <div id="onboardingModal" class="modal">
+        <div class="modal-card">
+            <h2>Welcome to ChatterUp 👋</h2>
+            <p>Enter your name to start chatting</p>
+            <input type="text" id="usernameInput" placeholder="Your name..." />
+            <button id="joinBtn">Join Chat</button>
+        </div>
+    </div>
+
+    <!-- App Container -->
+    <div class="app-container">
+
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <h3>Online Users</h3>
+            <ul id="userList"></ul>
+            <div class="user-count">
+                Users online: <span id="userCount">0</span>
+            </div>
+        </aside>
+
+        <!-- Chat Section -->
+        <main class="chat-section">
+
+            <!-- Header -->
+            <header class="chat-header">
+                <h2 id="welcomeText">Welcome 👋</h2>
+                <span id="typingIndicator"></span>
+            </header>
+
+            <!-- Messages -->
+            <div id="messages" class="messages"></div>
+
+            <!-- Input -->
+            <div class="chat-input">
+                <input type="text" id="messageInput" placeholder="Type a message..." />
+                <button id="sendBtn">Send</button>
+            </div>
+
+        </main>
+    </div>
+
+    <!-- JS -->
+    <script src="./main.js"></script>
+</body>
+
+</html>
