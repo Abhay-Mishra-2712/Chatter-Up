@@ -24,8 +24,8 @@
 
 ## 📸 Screenshots
 
-![App Screenshot](https://github.com/Abhay-Mishra-2712/Chatter-Up/blob/main/public/screenshot/Welcome.png)
-(https://github.com/Abhay-Mishra-2712/Chatter-Up/blob/main/public/screenshot/Chat.png)
+![Welcome](https://github.com/Abhay-Mishra-2712/Chatter-Up/blob/main/public/screenshot/Welcome.png)
+![Chatting Page](https://github.com/Abhay-Mishra-2712/Chatter-Up/blob/main/public/screenshot/Chat.png)
 
 ---
 
