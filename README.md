@@ -24,10 +24,10 @@
 
 ## 📸 Screenshots
 
-![App Screenshot](https://github.com/Abhay-Mishra-2712/expense-tracker/blob/main/public/screenshots/app.png)
+![App Screenshot](https://github.com/Abhay-Mishra-2712/Chatter-Up/blob/main/public/screenshot/Welcome.png)
+(https://github.com/Abhay-Mishra-2712/Chatter-Up/blob/main/public/screenshot/Chat.png)
 
 ---
-
 
 ## ✨ What is ChatterUp?
 
@@ -257,13 +257,6 @@ Add `MONGO_URI` in the Railway dashboard under Variables.
 
 ---
 
-
-| Onboarding                                                    | Chat Room                                                   | Typing Indicator                                                     |
-| ------------------------------------------------------------- | ----------------------------------------------------------- | -------------------------------------------------------------------- |
-| ![Join](https://via.placeholder.com/280x180?text=Join+Screen) | ![Chat](https://via.placeholder.com/280x180?text=Chat+Room) | ![Typing](https://via.placeholder.com/280x180?text=Typing+Indicator) |
-
----
-
 ## 🤝 Contributing
 
 1. Fork the repository
@@ -273,7 +266,6 @@ Add `MONGO_URI` in the Railway dashboard under Variables.
 5. Open a Pull Request
 
 ---
-
 
 ## 👨‍💻 Author
 
